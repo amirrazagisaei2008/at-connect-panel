@@ -1,7 +1,9 @@
 name = "at-connect-panel"
 main = "worker.js"
 compatibility_date = "2026-01-01"
-
+[[kv_namespaces]]
+binding = "AT_VPN_KV"
+id = "f1ea6ca8a8ca4f93a9582cb3731474ca"
 # نکته مهم:
 # بعد از اتصال این مخزن گیت‌هاب به کلادفلر (Workers & Pages -> Create -> Import a repository):
 # 1) در داشبورد کلادفلر یک KV Namespace بسازید (مثلاً at-vpn-db)
