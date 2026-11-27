@@ -1,0 +1,11 @@
+name = "at-connect-panel"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# نکته مهم:
+# بعد از اتصال این مخزن گیت‌هاب به کلادفلر (Workers & Pages -> Create -> Import a repository):
+# 1) در داشبورد کلادفلر یک KV Namespace بسازید (مثلاً at-vpn-db)
+# 2) در تنظیمات همین Worker وارد Settings -> Bindings -> Add -> KV Namespace شوید
+#    و Variable name را دقیقاً AT_VPN_KV قرار دهید.
+# 3) (اختیاری) در Settings -> Variables and Secrets متغیر ADMIN_PASSWORD را با رمز دلخواه خود اضافه کنید
+#    (اگر اضافه نکنید، رمز پیش‌فرض ATAdmin2026 خواهد بود).
